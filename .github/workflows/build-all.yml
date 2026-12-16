@@ -5,6 +5,9 @@ on:
 
 jobs:
   build:
+    permissions:
+      contents: write
+      actions: write
     strategy:
       fail-fast: false
       matrix:
