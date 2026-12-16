@@ -3,7 +3,7 @@
 
 ## AnyKernel setup
 properties() { '
-kernel.string=YAKP - BakaSU by MiguVT
+kernel.string=YAKP - BakaSU by Ediwq14
 do.devicecheck=1
 do.modules=0
 do.systemless=0
