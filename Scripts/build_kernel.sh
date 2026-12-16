@@ -69,13 +69,7 @@ EXTRA_CFG="out/ci-extra.config"
 : > "${EXTRA_CFG}"
 echo "CONFIG_KSU=y" >> "${EXTRA_CFG}"
 
-if [ "${SUSFS_SUPPORT}" = "true" ]; then
-  echo "CONFIG_KSU_SUSFS=y" >> "${EXTRA_CFG}"
-fi
 
-if [ "${BBG_SUPPORT}" = "true" ]; then
-  echo "CONFIG_BBG=y" >> "${EXTRA_CFG}"
-fi
 
 cat "${EXTRA_CFG}" >> out/.config
 make ${MAKE_ARGS} olddefconfig

@@ -12,27 +12,11 @@ jobs:
           # Default Build (LineageOS)
           - name: LineageOS
             kernel_type: LineageOS
-            kernel_repo: https://github.com/LineageOS/android_kernel_nothing_sm8475.git
-            kernel_branch: lineage-23.2
+            kernel_repo: https://github.com/Pong-Development/kernel_nothing_sm8475.git
+            kernel_branch: 17
             kernel_defconfig: gki_defconfig
             extra_configs: vendor/waipio_GKI.config vendor/nothing/waipio_GKI.config vendor/debugfs.config
             extra_patches_dir: ''
-            susfs_support: true
-            bbg_support: false
-            susfs_force: false
-
-          # NothingOSS Build
-          - name: NothingOSS
-            kernel_type: NothingOSS
-            kernel_repo: https://github.com/NothingOSS/android_kernel_msm-5.10_nothing_sm8475.git
-            kernel_branch: sm8475/b/mr
-            kernel_defconfig: gki_defconfig
-            extra_configs: vendor/waipio_GKI.config
-            extra_patches_dir: ''
-            susfs_support: true
-            bbg_support: false
-            susfs_force: false
-
 
     uses: ./.github/workflows/build.yml
     with:
@@ -42,6 +26,3 @@ jobs:
       kernel_defconfig: ${{ matrix.kernel_defconfig }}
       extra_configs: ${{ matrix.extra_configs }}
       extra_patches_dir: ${{ matrix.extra_patches_dir }}
-      susfs_support: ${{ matrix.susfs_support }}
-      bbg_support: ${{ matrix.bbg_support }}
-      susfs_force: ${{ matrix.susfs_force }}

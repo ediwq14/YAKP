@@ -111,7 +111,7 @@ Official `magiskboot` can run in `Linux` environments normally, if you're a Linu
 ## Build it yourself
 
 1. Fork this repo.
-2. Go to **Actions** $\rightarrow$ **Build NP2 Kernel** $\rightarrow$ **Run workflow**.
+2. Go to **Actions** $\rightarrow$ **Build YAKP** $\rightarrow$ **Run workflow**.
 3. Download the zip from the completed run.
 
 ## Building Kernel with BakaSU
